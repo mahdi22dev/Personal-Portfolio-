@@ -50,7 +50,7 @@ export const projectsData = [
     title: "Studylog",
     description:
       "A productivity study tracker designed to help users organize schedules, monitor progress.",
-    tags: ["Framer motion", "shadcn ui", "PostgreSQL", "cloudflare"],
+    tags: ["Framer motion", "shadcn ui", "SQLlite", "cloudflare"],
     imageUrl: study,
     previewLink: "https://studylog-eight.vercel.app",
     sourceLink: "https://github.com/mahdi22dev/studylog",
@@ -59,7 +59,7 @@ export const projectsData = [
     title: "Cutandsear",
     description:
       "A culinary blog and recipe platform where food enthusiasts can discover curated dishes.",
-    tags: ["Framer motion", "shadcn ui", "PostgreSQL", "Cloudflare"],
+    tags: ["Framer motion", "shadcn ui", "SQLlite", "Cloudflare"],
     imageUrl: cutandsear,
     previewLink: "https://cutandsear.com/",
     sourceLink: "https://github.com/mahdi22dev",
