@@ -5,6 +5,8 @@ import fileupload from "@/public/file.png";
 import countdown from "@/public/countdown.png";
 import blog from "@/public/blog.png";
 import starterpedia from "@/public/starterpedia.PNG";
+import cutandsear from "@/public/screen_cutandsear.png";
+import study from "@/public/study.png";
 export const links = [
   {
     name: "Home",
@@ -45,6 +47,24 @@ export const experiencesData = [
 
 export const projectsData = [
   {
+    title: "Studylog",
+    description:
+      "A productivity study tracker designed to help users organize schedules, monitor progress.",
+    tags: ["Framer motion", "shadcn ui", "PostgreSQL", "cloudflare"],
+    imageUrl: study,
+    previewLink: "https://studylog-eight.vercel.app",
+    sourceLink: "https://github.com/mahdi22dev/studylog",
+  },
+  {
+    title: "Cutandsear",
+    description:
+      "A culinary blog and recipe platform where food enthusiasts can discover curated dishes.",
+    tags: ["Framer motion", "shadcn ui", "PostgreSQL", "Cloudflare"],
+    imageUrl: cutandsear,
+    previewLink: "https://cutandsear.com/",
+    sourceLink: "https://github.com/mahdi22dev",
+  },
+  {
     title: "Phonearmor",
     description: "Phone cases ecommerce store built with Next Js 14",
     tags: ["React", "Next.js", "Shadcn ui", "contentful"],
@@ -61,23 +81,23 @@ export const projectsData = [
     previewLink: "https://starterpedia.vercel.app/home",
     sourceLink: "https://github.com/mahdi22dev/",
   },
-  {
-    title: "Daily Life Blog",
-    description: "I built this blog using Next.js and sanity.io ",
-    tags: ["React", "Framer motion", "Next.js", "Sanity.io"],
-    imageUrl: blog,
-    previewLink: "https://blog-website-m.vercel.app/",
-    sourceLink: "https://github.com/mahdi22dev/Blog",
-  },
-  {
-    title: "Countdown Hub",
-    description:
-      "Users Can create custom countdown, and also count days to thier favorite upcoming show.",
-    tags: ["React", "Next.js", "Prisma", "MongoDb", "daisyui"],
-    imageUrl: countdown,
-    previewLink: "https://countdown-phi-seven.vercel.app/",
-    sourceLink: "https://github.com/mahdi22dev/countdown/",
-  },
+  // {
+  //   title: "Daily Life Blog",
+  //   description: "I built this blog using Next.js and sanity.io ",
+  //   tags: ["React", "Framer motion", "Next.js", "Sanity.io"],
+  //   imageUrl: blog,
+  //   previewLink: "https://blog-website-m.vercel.app/",
+  //   sourceLink: "https://github.com/mahdi22dev/Blog",
+  // },
+  // {
+  //   title: "Countdown Hub",
+  //   description:
+  //     "Users Can create custom countdown, and also count days to thier favorite upcoming show.",
+  //   tags: ["React", "Next.js", "Prisma", "MongoDb", "daisyui"],
+  //   imageUrl: countdown,
+  //   previewLink: "https://countdown-phi-seven.vercel.app/",
+  //   sourceLink: "https://github.com/mahdi22dev/countdown/",
+  // },
 ];
 
 export const skillsData = [
